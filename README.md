@@ -9,8 +9,8 @@ Sistema de descuentos con tests unitarios y de integración para aprender TDD.
 2. Crea un entorno virtual:
 ```bash
 python -m venv venv
-source venv/bin/activate  # Linux/Mac
-venv\Scripts\activate     # Windows
+source .venv/bin/activate  # Linux/Mac
+.venv\Scripts\activate     # Windows
 ```
 
 3. Instala las dependencias:
